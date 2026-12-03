@@ -1,0 +1,184 @@
+
+/* =================================
+   1. Main Colors
+================================= */
+
+:root {
+    --purple: #9275AD;
+    --purple-dark: #59436F;
+    --purple-light: #E8DDF2;
+    --background: #3a0e428c;
+    --white: #FFFFFF;
+    --text: #c243e9;
+    --gray: #77727D;
+    --success: #719B82;
+    --danger: #C97883;
+    --warning: #a15faa;
+}
+h1 {
+    color: #FFFFFF;
+}
+body {
+    background-color: var(--background);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.navbar {
+    background-color: var(--purple-dark) !important;
+    padding: 15px;
+}
+
+.navbar-brand {
+    color: var(--white) !important;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: #af77dd !important;
+}
+
+.nav-link:hover {
+    color: var(--purple-light) !important;
+}
+
+h1, h2, h3 {
+    color: var(--purple-dark);
+    font-weight: bold;
+}
+
+h1 {
+    margin-bottom: 25px;
+}
+.card {
+    background-color: var(--white);
+    border: 1px solid var(--purple-light);
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(89, 67, 111, 0.08);
+}
+
+.card:hover {
+    box-shadow: 0 6px 16px rgba(89, 67, 111, 0.14);
+}
+
+form label {
+    color: var(--purple-dark);
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+form input,
+form select {
+    border: 1px solid #D5C6E2 !important;
+    border-radius: 8px !important;
+    padding: 10px !important;
+}
+
+form input:focus,
+form select:focus {
+    border-color: var(--purple) !important;
+    box-shadow: 0 0 0 3px rgba(146, 117, 173, 0.15) !important;
+    outline: none;
+}
+
+.btn-primary {
+    background-color: var(--purple) !important;
+    border-color: var(--purple) !important;
+    color: rgb(235, 232, 236) !important;
+}
+
+.btn-primary:hover {
+    background-color: var(--purple-dark) !important;
+    border-color: var(--purple-dark) !important;
+}
+
+.btn-success {
+    background-color: var(--success) !important;
+    border-color: var(--success) !important;
+}
+
+.btn-danger {
+    background-color: var(--danger) !important;
+    border-color: var(--danger) !important;
+}
+
+.btn-warning {
+    background-color: var(--warning) !important;
+    border-color: var(--warning) !important;
+    color: #34323B !important;
+}
+
+/* =================================
+   8. Tables
+================================= */
+
+table {
+    background-color: var(--white);
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+thead th {
+    background-color: var(--purple-dark) !important;
+    color: white !important;
+    text-align: center;
+    padding: 14px !important;
+}
+
+tbody td {
+    text-align: center;
+    vertical-align: middle;
+    padding: 12px !important;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #F8F5FA;
+}
+
+tbody tr:hover {
+    background-color: var(--purple-light);
+}
+
+.stat-card {
+    background-color: var(--white);
+    border-right: 5px solid var(--purple);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.stat-card h3 {
+    color: var(--purple-dark);
+}
+
+.stat-card p {
+    color: var(--gray);
+}
+
+
+.alert {
+    border-radius: 10px;
+}
+footer {
+    background-color: var(--purple-dark);
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+    .card {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+}
